@@ -133,12 +133,12 @@ iptables: command not found
 فما عنديش مخرجات حقيقية أعرضها لك منها  
 
 اللي بتعمله انت  
-`sudo apt install nmap` بعدها `nmap -sT -p 22,80,443 عنوان-جهازك`  
+تثبتها بالأمر `sudo apt install nmap` بعدها `nmap -sT -p 22,80,443 عنوان-جهازك`  
 والنتيجة بتفرق بين `open` و`closed` و`filtered`  
 والتلاتة معناها بالظبط اللي شرحناه فوق  
 
 وللقواعد عندك  
-`sudo iptables -L -n -v` أو `sudo nft list ruleset` حسب توزيعتك  
+وللقواعد عندك الأمر `sudo iptables -L -n -v` أو `sudo nft list ruleset` حسب توزيعتك  
 
 ## أفكار غلط
 
