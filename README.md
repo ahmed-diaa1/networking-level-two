@@ -1,5 +1,7 @@
 # الشبكات المستوى التاني
 
+النسخة الإنجليزية: [networking-level-two-en](https://github.com/ahmed-diaa1/networking-level-two-en)  
+
 ده المستوى التاني بعد [الشبكات من الصفر](https://github.com/ahmed-diaa1/networking-from-zero)  
 اللي هناك بيشرح الفكرة من أولها  
 واللي هنا بيدخل جوه الاتصال نفسه ويقيس ويقرا الأرقام  
